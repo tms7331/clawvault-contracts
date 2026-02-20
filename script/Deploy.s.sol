@@ -15,7 +15,7 @@ import "../src/SavingsVault.sol";
  *         Seeds the deployer, router, and vault with MockUSDC for testing.
  *
  * Usage:
- *   forge script script/Deploy.s.sol --rpc-url http://127.0.0.1:8545 --broadcast
+ *   forge script script/Deploy.s.sol --rpc-url https://sepolia.base.org --broadcast
  */
 contract Deploy is Script {
     function run() external {
